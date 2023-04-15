@@ -1,0 +1,3 @@
+Welcome to the ai-hackathon wiki!
+
+Our logo was AI Generated using the term "Hackathon": https://hotpot.ai/art-generator
