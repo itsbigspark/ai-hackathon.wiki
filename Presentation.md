@@ -12,3 +12,6 @@
 
 ### Tasks
 1. Get the code for the Titanic Kaggle, competition, one of the easy ones
+
+
+![hackathon](https://user-images.githubusercontent.com/35365478/233160049-95da379d-5dd2-435c-a33d-a4c6fe9c1eb1.png)
