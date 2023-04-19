@@ -1,4 +1,4 @@
-# Generating Synthetic Data on Example of *Giganic*
+# Generating Synthetic Data on Example of *Gitanic*
 
 
 ## Initial assumptions
