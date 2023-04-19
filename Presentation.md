@@ -1,0 +1,1 @@
+# Generating Synthetic Data on Example of *Giganic*
